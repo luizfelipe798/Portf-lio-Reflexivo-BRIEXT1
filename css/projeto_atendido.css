@@ -1,0 +1,728 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    min-height: 100vh;
+
+    background-color: #03051f;
+    color: #f5f6fa;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+header {
+    width: 100%;
+    height: 96px;
+
+    padding: 7px clamp(25px, 5vw, 70px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 24px;
+
+    background-color: #03051f;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+
+    position: relative;
+    z-index: 10;
+}
+
+.link_logo_header {
+    display: flex;
+    align-items: center;
+
+    flex-shrink: 0;
+}
+
+.logo_header {
+    display: block;
+
+    width: 225px;
+    height: auto;
+
+    object-fit: contain;
+}
+
+.header_links {
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: clamp(14px, 1.7vw, 26px);
+
+    list-style: none;
+}
+
+.header_links li {
+    display: block;
+    flex-shrink: 0;
+}
+
+.header_links li a {
+    display: inline-block;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    color: #85899f;
+
+    white-space: nowrap;
+
+    transition: color 0.25s ease;
+}
+
+.header_links li a b {
+    color: #bfc5d7;
+    font-weight: 700;
+}
+
+.header_links li a:hover {
+    color: #ffffff;
+}
+
+.header_btn {
+    width: 235px;
+    min-height: 46px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 20px;
+
+    background-color: #0d4fc3;
+
+    color: #ffffff;
+
+    border-radius: 50px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    box-shadow: 0 0 16px rgba(13, 93, 231, 0.55);
+
+    transition:
+        background-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+.header_btn:hover {
+    background-color: #1265ed;
+
+    box-shadow: 0 0 23px rgba(13, 93, 231, 0.8);
+
+    transform: translateY(-2px);
+}
+
+main {
+    width: 100%;
+
+    background-color: #03051f;
+
+    color: #f5f6fa;
+
+    padding-bottom: 65px;
+
+    overflow: hidden;
+}
+
+.hero {
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    padding: 65px clamp(25px, 5vw, 75px) 55px;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(260px, 0.75fr)
+        minmax(0, 1.45fr);
+
+    align-items: center;
+
+    gap: clamp(30px, 5vw, 70px);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 4.2vw, 58px);
+
+    font-weight: 750;
+
+    line-height: 1.12;
+
+    letter-spacing: -1.5px;
+
+    color: #f5f6fa;
+}
+
+.hero h1 span {
+    color: #28649e;
+}
+
+.hero img {
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.28);
+}
+
+.laboratorio {
+    width: 100%;
+    max-width: 1300px;
+
+    margin: 0 auto;
+
+    padding: 55px clamp(25px, 5vw, 70px);
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: clamp(30px, 5vw, 65px);
+}
+
+.titulo-laboratorio,
+.titulo-laboratio {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 23px;
+}
+
+.titulo-laboratorio img,
+.titulo-laboratio img {
+    width: 100%;
+
+    aspect-ratio: 1.15 / 1;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border-radius: 16px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+.titulo-laboratorio h2,
+.titulo-laboratio h2 {
+    font-size: clamp(27px, 3vw, 36px);
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    color: #f5f6fa;
+}
+
+.titulo-laboratorio h2::after,
+.titulo-laboratio h2::after {
+    content: "";
+
+    display: block;
+
+    width: 65px;
+    height: 4px;
+
+    background-color: #0d5de7;
+
+    border-radius: 10px;
+
+    margin-top: 13px;
+}
+
+.descricao-laboratorio {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 38px;
+
+    background-color: rgba(255, 255, 255, 0.045);
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+
+    border-radius: 18px;
+}
+
+.descricao-laboratorio p {
+    width: 100%;
+
+    font-size: 17px;
+
+    font-weight: 400;
+
+    line-height: 1.75;
+
+    color: #b4b9cb;
+}
+
+.necessidade {
+    width: calc(100% - 50px);
+    max-width: 1160px;
+
+    margin: 45px auto;
+
+    padding: 48px clamp(25px, 5vw, 65px);
+
+    background-color: rgba(255, 255, 255, 0.045);
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+
+    border-left: 4px solid #28649e;
+
+    border-radius: 16px;
+}
+
+.titulo-necessidade {
+    width: 100%;
+}
+
+.titulo-necessidade h2 {
+    font-size: clamp(27px, 3vw, 36px);
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    color: #f5f6fa;
+
+    margin-bottom: 22px;
+}
+
+.titulo-necessidade p {
+    max-width: 950px;
+
+    font-size: 17px;
+
+    line-height: 1.75;
+
+    color: #b4b9cb;
+}
+
+.objetivo {
+    width: calc(100% - 50px);
+    max-width: 1160px;
+
+    margin: 35px auto 55px;
+
+    padding: 48px clamp(25px, 5vw, 65px);
+
+    background: linear-gradient(
+        115deg,
+        rgba(13, 79, 195, 0.16),
+        rgba(255, 255, 255, 0.035)
+    );
+
+    border: 1px solid rgba(46, 111, 218, 0.22);
+
+    border-left: 4px solid #0d5de7;
+
+    border-radius: 16px;
+}
+
+.titulo-objetivo {
+    width: 100%;
+}
+
+.titulo-objetivo h2 {
+    font-size: clamp(27px, 3vw, 36px);
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    color: #f5f6fa;
+
+    margin-bottom: 22px;
+}
+
+.titulo-objetivo p {
+    max-width: 950px;
+
+    font-size: 17px;
+
+    line-height: 1.75;
+
+    color: #b4b9cb;
+}
+
+.header_btn:focus-visible,
+.header_links a:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+}
+
+@media screen and (max-width: 1200px) {
+
+    header {
+        padding-left: 28px;
+        padding-right: 28px;
+
+        gap: 16px;
+    }
+
+    .logo_header {
+        width: 195px;
+    }
+
+    .header_links {
+        gap: 16px;
+    }
+
+    .header_links li a {
+        font-size: 12.5px;
+    }
+
+    .header_btn {
+        width: 175px;
+
+        font-size: 13px;
+    }
+
+    .hero {
+        grid-template-columns:
+            minmax(220px, 0.7fr)
+            minmax(0, 1.3fr);
+
+        gap: 35px;
+    }
+
+}
+
+@media screen and (max-width: 900px) {
+
+    /* Cabeçalho */
+
+    header {
+        height: auto;
+
+        flex-wrap: wrap;
+
+        justify-content: space-between;
+
+        padding: 14px 24px 8px;
+
+        gap: 12px;
+    }
+
+
+    .link_logo_header {
+        order: 1;
+    }
+
+    .logo_header {
+        width: 200px;
+    }
+
+    .header_btn {
+        order: 2;
+
+        width: 190px;
+
+        min-height: 43px;
+    }
+
+    .header_links {
+        order: 3;
+
+        flex: 0 0 100%;
+
+        width: 100%;
+
+        justify-content: flex-start;
+
+        gap: 25px;
+
+        overflow-x: auto;
+
+        padding: 10px 0 6px;
+
+        scrollbar-width: none;
+    }
+
+    .header_links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .header_links li a {
+        font-size: 13px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+        padding: 45px 28px 35px;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px, 6vw, 52px);
+    }
+
+    .hero img {
+        width: 100%;
+
+        aspect-ratio: 16 / 9;
+    }
+
+    .laboratorio {
+        gap: 30px;
+
+        padding: 40px 28px;
+    }
+
+    .descricao-laboratorio {
+        padding: 28px;
+    }
+
+    .necessidade,
+    .objetivo {
+        width: calc(100% - 56px);
+
+        padding: 38px 32px;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 12px 18px 7px;
+
+        gap: 10px;
+    }
+
+
+    .logo_header {
+        width: clamp(130px, 44vw, 175px);
+    }
+
+
+    .header_btn {
+        width: clamp(125px, 37vw, 160px);
+
+        min-height: 40px;
+
+        padding: 9px 10px;
+
+        font-size: 12px;
+    }
+
+
+    .header_links {
+        gap: 22px;
+
+        padding-top: 10px;
+        padding-bottom: 7px;
+    }
+
+    .header_links li a {
+        font-size: 13px;
+    }
+
+    main {
+        padding-bottom: 30px;
+    }
+
+    .hero {
+        padding: 38px 20px 28px;
+
+        gap: 23px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 8.5vw, 44px);
+
+        line-height: 1.13;
+
+        letter-spacing: -1px;
+    }
+
+    .hero img {
+        aspect-ratio: 16 / 10;
+
+        border-radius: 12px;
+    }
+
+    .laboratorio {
+        grid-template-columns: 1fr;
+
+        gap: 23px;
+
+        padding: 30px 20px;
+    }
+
+    .titulo-laboratorio,
+    .titulo-laboratio {
+        gap: 17px;
+    }
+
+    .titulo-laboratorio img,
+    .titulo-laboratio img {
+        aspect-ratio: 1.2 / 1;
+
+        border-radius: 12px;
+    }
+
+    .titulo-laboratorio h2,
+    .titulo-laboratio h2 {
+        font-size: 29px;
+    }
+
+    .descricao-laboratorio {
+        padding: 24px;
+
+        border-radius: 14px;
+    }
+
+    .descricao-laboratorio p {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+
+    /* Necessidade */
+
+    .necessidade {
+        width: calc(100% - 40px);
+
+        margin: 25px auto;
+
+        padding: 30px 24px;
+
+        border-radius: 13px;
+    }
+
+    .titulo-necessidade h2 {
+        font-size: 27px;
+
+        margin-bottom: 17px;
+    }
+
+    .titulo-necessidade p {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+    .objetivo {
+        width: calc(100% - 40px);
+
+        margin: 25px auto;
+
+        padding: 30px 24px;
+
+        border-radius: 13px;
+    }
+
+    .titulo-objetivo h2 {
+        font-size: 27px;
+
+        margin-bottom: 17px;
+    }
+
+    .titulo-objetivo p {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+}
+
+@media screen and (max-width: 360px) {
+
+    header {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .header_links {
+        gap: 18px;
+    }
+
+    .hero {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .laboratorio {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .necessidade,
+    .objetivo {
+        width: calc(100% - 32px);
+
+        padding: 25px 20px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .header_btn,
+    .header_links li a {
+        transition: none;
+    }
+
+}
