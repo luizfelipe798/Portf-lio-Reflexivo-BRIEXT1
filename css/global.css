@@ -1,0 +1,22 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    font-family: var(--font_textos);
+    background-color: var(--cor_fundo_principal);
+}
+
+:root {
+    --cor_fundo_principal: #000220;
+    --cor_branco: #f5f5f5;
+    --cor_textos: #a2a4b0;
+    --azul_titulo: #225b97;
+    --font_titulos: 'Arial', sans-serif;
+    --font_textos: 'Arial', sans-serif;
+    --cor_azul_botoes: #0b5ce6;
+}
