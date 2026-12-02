@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -11,7 +12,6 @@ html {
 body {
     width: 100%;
     min-width: 320px;
-
     min-height: 100vh;
 
     background-color: #03051f;
@@ -42,6 +42,7 @@ header {
     align-items: center;
     justify-content: space-between;
 
+    flex-wrap: nowrap;
     gap: 24px;
 
     background-color: #03051f;
@@ -96,9 +97,7 @@ header {
 
     white-space: nowrap;
 
-    transition:
-        color 0.25s ease,
-        transform 0.25s ease;
+    transition: color 0.25s ease;
 }
 
 .header_links li a b {
@@ -123,7 +122,6 @@ header {
     padding: 12px 20px;
 
     background-color: #0d4fc3;
-
     color: #ffffff;
 
     border-radius: 50px;
@@ -161,8 +159,11 @@ main {
 
 .hero_container {
     width: 100%;
+    max-width: 1500px;
 
-    min-height: calc(100svh - 96px);
+    min-height: max(490px, calc(100svh - 96px));
+
+    margin: 0 auto;
 
     display: grid;
 
@@ -303,6 +304,8 @@ main {
     object-fit: contain;
 
     object-position: top center;
+
+    margin-top: 5px;
 }
 
 @media screen and (max-width: 1200px) {
@@ -332,11 +335,17 @@ main {
         font-size: 13px;
     }
 
+    .hero_container {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 0.9fr);
+
+        gap: 20px;
+    }
+
 }
 
 @media screen and (max-width: 900px) {
-
-    /* Cabeçalho */
 
     header {
         height: auto;
@@ -351,9 +360,6 @@ main {
 
         gap: 12px;
     }
-
-
-    /* Logo */
 
     .link_logo_header {
         order: 1;
@@ -422,6 +428,8 @@ main {
 
         max-height: none;
 
+        min-height: 0;
+
         padding-top: 0;
 
         overflow: visible;
@@ -475,13 +483,17 @@ main {
     }
 
     .hero_container {
-        padding: 34px 20px 0;
+        padding: 38px 20px 0;
 
-        gap: 20px;
+        gap: 22px;
+    }
+
+    .hero_text_container {
+        width: 100%;
     }
 
     .hero_text_container h1 {
-        font-size: clamp(35px, 8.6vw, 46px);
+        font-size: clamp(35px, 9vw, 46px);
 
         line-height: 1.12;
 
@@ -503,15 +515,13 @@ main {
 
         min-height: 52px;
 
-        padding: 13px 18px;
-
         font-size: 15px;
 
         margin-bottom: 14px;
     }
 
     .hero_imagem_container img {
-        width: min(100%, 360px);
+        width: min(100%, 390px);
 
         height: auto;
 
